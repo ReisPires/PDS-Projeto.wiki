@@ -25,4 +25,4 @@ Toda a equipe atuará como desenvolvedor do projeto. Entretanto, cada um possuir
 ## Canais de Comunicação
 Além deste repositório, foi criado uma [pasta do Google Drive](https://drive.google.com/drive/folders/0B9c2rKIgLb9cM01CNF9CcGlfNzQ?usp=sharing) para que documentos sejam armazenados. 
 
-Além de documentos referentes ao projeto que possam surgir (sendo estes armazenados na subpasta de Documentação do Projeto), todas _sprints_ possuirão um relatório final mais detalhado, que será armazenado na subpasta Sprints.
+Além de documentos referentes ao projeto que possam surgir (sendo estes armazenados na subpasta de Documentação do Projeto), todas _sprints_ possuirão um relatório final mais detalhado, que será armazenado na subpasta Sprints. Dentro da subpasta Templates está o modelo utilizado para o relatório final de cada sprint.
