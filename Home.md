@@ -18,7 +18,7 @@ Por fim, haverá uma seção de [Relatório de Problemas](https://github.com/Rei
 Toda a equipe atuará como desenvolvedor do projeto. Entretanto, cada um possuirá um papel específico, que pode sofrer poucas modificações assim que o projeto for definido. São elas:
 
 * Guilherme Yutaka Nishioka: **tester do projeto**. Terá a responsabilidade de analisar onde podem ocorrer problemas e testá-los ao longo do processo.
-* Gustavo Takachi Toyota: junto com Guilherme, atuará como **tester_ do projeto**.
+* Gustavo Takachi Toyota: junto com Guilherme, atuará como **tester do projeto**.
 * Pedro Reis Pires: **Product Owner**. Terá a responsabilidade de entender com o cliente como deve ser o produto final e atualizar a seção de Product Backlog
 * William Adriano Alves: **Scrum Master**. Terá a responsabilidade de atualizar as seções de Sprint Backlog e Histórico de Sprints.
 
