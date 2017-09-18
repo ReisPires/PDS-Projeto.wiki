@@ -1,4 +1,4 @@
-# MVP1
+### MVP1
 1. Criação do Banco de Dados
 
 2. Estrutura da tela de Login
@@ -26,7 +26,7 @@
 
 19. Envio de notificações
 
-# MVP2
+### MVP2
 20. Cadastro de aluno em atividade
 21. Cadastro individual de aluno
 22. Cadastro individual de responsável
