@@ -5,7 +5,9 @@ Data de término: 24/09/17
 ## **Funcionalidades implementadas:**
 
 **1- Criação do Banco de Dados**
+
 Responsáveis: Guilherme e Pedro
+
 Definir o modelo do banco de dados e implementa-lo.
 
 **2- Estrutura da tela de Login**
