@@ -1,4 +1,4 @@
-# **Sprint #1 **
+# ** Sprint #1 **
 Data de início: 18/09/17   
 Data de término: 24/09/17
 
