@@ -1,5 +1,5 @@
 # **Sprint #1 **
-Data de início: 18/09/17
+Data de início: 18/09/17   
 Data de término: 24/09/17
 
 ## **Funcionalidades implementadas:**
@@ -16,6 +16,5 @@ Responsáveis: Gustavo e William
 
 **4- Estrutura da tela de Lista de Atividades**  
 Responsáveis: Gustavo e William   
-
 Montar a estrutura das telas acima, sem funcionalidades, apenas
 a criação dos campos.
