@@ -46,7 +46,7 @@ Responsáveis: Gustavo e William
 Responsáveis: Gustavo e William   
 
 Montar a estrutura das telas acima, sem funcionalidades, apenas
-a criação dos campos.
+a criação dos campos e implementação da transição entre as telas.
 
 **7- Modelos do CSV**  
 Responsáveis: Pedro e Guilherme   
