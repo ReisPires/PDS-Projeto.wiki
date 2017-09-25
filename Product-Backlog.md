@@ -1,14 +1,13 @@
 ### MVP1
-1. Criação do Banco de Dados
+1. Estrutura da tela de Login **[Pendente]**
+2. Estrutura da tela de Primeiro Acesso **[Pendente]**
+3. Estrutura da tela de Cadastro por CSV 
+4. Estrutura da tela de Inserção de Informação
+5. Estrutura da tela de Lista de Atividades **[Pendente]**
+6. Estrutura da tela de Atividade
+7. Estrutura da tela de Envio de Notificação
 
-2. Estrutura da tela de Login
-3. Estrutura da tela de Primeiro Acesso
-4. Estrutura da tela de Cadastro por CSV
-5. Estrutura da tela de Inserção de Informação
-6. Estrutura da tela de Lista de Atividades
-7. Estrutura da tela de Atividade
-8. Estrutura da tela de Envio de Notificação
-
+8. Modelos dos CSV **[Novo]**
 9. Comandos no Banco de Dados
 
 10. Login no primeiro acesso
