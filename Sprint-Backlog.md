@@ -10,24 +10,24 @@ Responsáveis: Gustavo e William
 **2- Estrutura da tela de Primeiro Acesso**  
 Responsáveis: Gustavo e William   
 
-**3- Estrutura da tela de Lista de Atividades**  
+**4- Estrutura da tela de Inserção de Informação**  
+Responsáveis: Gustavo e William  
+
+**5- Estrutura da tela de Lista de Atividades**  
 Responsáveis: Gustavo e William   
 
-**4- Estrutura da tela de inserção e formatação**  
+**6- Estrutura da tela de atividade**  
 Responsáveis: Gustavo e William   
 
-**5- Estrutura da tela de atividades**  
-Responsáveis: Gustavo e William   
-
-**6- Estrutura da tela de envio de notificações**  
+**7- Estrutura da tela de envio de notificações**  
 Responsáveis: Gustavo e William   
 
 Montar a estrutura das telas acima, sem funcionalidades, apenas
 a criação dos campos e implementação da transição entre as telas.
 
-**7- Modelos do CSV**  
+**8- Modelos do CSV**  
 Responsáveis: Pedro e Guilherme   
 
-**8- Comandos do Banco de dados**  
+**9- Comandos do Banco de dados**  
 Responsáveis: Pedro e Guilherme   
 
