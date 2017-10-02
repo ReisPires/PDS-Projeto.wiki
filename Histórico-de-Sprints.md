@@ -1,3 +1,30 @@
+# **Sprint #2**
+Data de início: 25/09/17   
+Data de término: 02/10/17   
+Link do repositório: https://github.com/ReisPires/PDS-Projeto/tree/c3aa110c24c64add88de1e9d2ffabb990107c464
+
+### **Funcionalidades implementadas:**
+1- Estrutura da tela de Login
+2- Estrutura da tela de Primeiro Acesso
+3- Estrutura da tela de Inserção de Informação
+4- Estrutura da tela de Lista de Atividades
+5- Estrutura da tela de atividade
+6- Estrutura da tela de envio de notificações
+7- Modelos do CSV
+8- Comandos do Banco de dados
+
+### **Problemas Encontrados:**
+A tabela de informações, no banco de dados, não recebia o código da atividade a qual as informações se referiam. 
+
+### **Problemas Resolvidos:**
+O banco de dados foi alterado, para que a tabela de informações recebesse o código da atividade a qual ela se refere. 
+
+### **Considerações Finais sobre a Sprint:**
+Dado a necessidade de validação com o cliente, referente a tela de login, excepcionalmente essa sprint teve duração maior,
+terminando na manhã de segunda (02 de outubro) e não na noite de domingo (01 de outubro), como planejado inicialmente. 
+
+## 
+
 # **Sprint #1**
 Data de início: 18/09/17   
 Data de término: 24/09/17   
