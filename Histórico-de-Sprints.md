@@ -4,14 +4,14 @@ Data de término: 02/10/17
 Link do repositório: https://github.com/ReisPires/PDS-Projeto/tree/c3aa110c24c64add88de1e9d2ffabb990107c464
 
 ### **Funcionalidades implementadas:**
-1- Estrutura da tela de Login
-2- Estrutura da tela de Primeiro Acesso
-3- Estrutura da tela de Inserção de Informação
-4- Estrutura da tela de Lista de Atividades
-5- Estrutura da tela de atividade
-6- Estrutura da tela de envio de notificações
-7- Modelos do CSV
-8- Comandos do Banco de dados
+1- Estrutura da tela de Login  
+2- Estrutura da tela de Primeiro Acesso  
+3- Estrutura da tela de Inserção de Informação  
+4- Estrutura da tela de Lista de Atividades  
+5- Estrutura da tela de atividade  
+6- Estrutura da tela de envio de notificações  
+7- Modelos do CSV  
+8- Comandos do Banco de dados  
 
 ### **Problemas Encontrados:**
 A tabela de informações, no banco de dados, não recebia o código da atividade a qual as informações se referiam. 
