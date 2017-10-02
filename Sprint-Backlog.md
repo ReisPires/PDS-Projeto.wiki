@@ -10,17 +10,17 @@ Responsáveis: Gustavo
 **2- Login no primeiro acesso**  
 Responsáveis: Gustavo e Guilherme 
 
-**4- Login normal**  
+**3- Login normal**  
 Responsáveis: Guilherme
 
-**5- Cadastro de alunos por CSV**  
+**4- Cadastro de alunos por CSV**  
 Responsáveis: Pedro
 
-**6- Cadastro de responsáveis por CSV**  
+**5- Cadastro de responsáveis por CSV**  
 Responsáveis: Pedro  
 
-**7- Cadastro de professores por CSV**  
+**6- Cadastro de professores por CSV**  
 Responsáveis: William   
 
-**8- Cadastro de atividades por CSV**  
+**7- Cadastro de atividades por CSV**  
 Responsáveis: William
