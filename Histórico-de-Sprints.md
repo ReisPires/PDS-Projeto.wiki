@@ -4,13 +4,13 @@ Data de término: 08/10/17
 Link do repositório: https://github.com/ReisPires/PDS-Projeto/tree/c3aa110c24c64add88de1e9d2ffabb990107c464
 
 ### **Funcionalidades implementadas:**
-1- Estrutura da tela de cadastro por CSV 
-2- Login no primeiro acesso  
-3- Login normal 
-4- Cadastro de alunos por CSV 
-5- Cadastro de responsáveis por CSV  
-6- Cadastro de professores por CSV  
-7- Cadastro de atividades por CSV 
+1- Estrutura da tela de cadastro por CSV   
+2- Login no primeiro acesso    
+3- Login normal   
+4- Cadastro de alunos por CSV   
+5- Cadastro de responsáveis por CSV    
+6- Cadastro de professores por CSV    
+7- Cadastro de atividades por CSV   
 
 ### **Problemas Encontrados:** 
 Não foram encontrados problemas nessa Sprint
