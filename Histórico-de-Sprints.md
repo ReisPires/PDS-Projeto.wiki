@@ -1,3 +1,27 @@
+# **Sprint #3**
+Data de início: 02/10/17   
+Data de término: 08/10/17   
+Link do repositório: https://github.com/ReisPires/PDS-Projeto/tree/c3aa110c24c64add88de1e9d2ffabb990107c464
+
+### **Funcionalidades implementadas:**
+1- Estrutura da tela de cadastro por CSV 
+2- Login no primeiro acesso  
+3- Login normal 
+4- Cadastro de alunos por CSV 
+5- Cadastro de responsáveis por CSV  
+6- Cadastro de professores por CSV  
+7- Cadastro de atividades por CSV 
+
+### **Problemas Encontrados:** 
+Não foram encontrados problemas nessa Sprint
+
+### **Problemas Resolvidos:**
+
+### **Considerações Finais sobre a Sprint:**
+Nessa sprint o grupo conseguiu encontrar seu ritmo, além de se organizar melhor, conseguindo, assim, desenvolver todas as funcionalidades planejadas.
+ 
+## 
+
 # **Sprint #2**
 Data de início: 25/09/17   
 Data de término: 02/10/17   
