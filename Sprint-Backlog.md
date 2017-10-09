@@ -1,26 +1,25 @@
-# **Sprint #3**
-Data de início: 02/09/17   
-Data de término: 08/10/17
+# **Sprint #4**
+Data de início: 09/09/17   
+Data de término: 15/10/17
 
 ## **Funcionalidades implementadas:**
 
-**1- Estrutura da tela de cadastro por CSV**   
-Responsáveis: Gustavo   
+**1- Inserção de informações (texto)**   
+Responsáveis: Grupo 
 
-**2- Login no primeiro acesso**  
-Responsáveis: Gustavo e Guilherme 
+**2- Inserção de informações (texto)**  
+Responsáveis: Grupo
 
-**3- Login normal**  
-Responsáveis: Guilherme
+**3- Visualização de informações**  
+Responsáveis: Grupo
 
-**4- Cadastro de alunos por CSV**  
-Responsáveis: Pedro
+**4- Edição de informações**  
+Responsáveis: Grupo
 
-**5- Cadastro de responsáveis por CSV**  
-Responsáveis: Pedro  
+**5- Envio de notificações**  
+Responsáveis: Grupo
 
-**6- Cadastro de professores por CSV**  
-Responsáveis: William   
+Para essa ultima Sprint, todo o grupo atuará no desenvolvimento das funcionalidades,
+sendo que o Gustavo atuará, principalmente, na conexão entre o back e front-end (com foco no segundo), enquanto o restante do grupo se focará no desenvolvimento do restante do back-end. 
 
-**7- Cadastro de atividades por CSV**  
-Responsáveis: William
+
