@@ -1,25 +1,22 @@
-# **Sprint #4**
-Data de início: 09/10/17   
-Data de término: 15/10/17
+# **Sprint #5**
+Data de início: 23/10/17   
+Data de término: 29/10/17
 
 ## **Funcionalidades implementadas:**
 
-**1- Inserção de informações (texto)**   
-Responsáveis: Grupo 
+**1- Atualização do Banco de Dados**   
+Responsáveis: Pedro 
 
-**2- Inserção de informações (Imagem)**  
-Responsáveis: Grupo
+**2- Cadastro individual de aluno**  
+Responsáveis: Gustavo e Guilherme
 
-**3- Visualização de informações**  
-Responsáveis: Grupo
+**3- Cadastro individual de responsável**  
+Responsáveis: Gustavo e Guilherme
 
-**4- Edição de informações**  
-Responsáveis: Grupo
+**4- Cadastro individual de professor**  
+Responsáveis: Gustavo e Guilherme
 
-**5- Envio de notificações**  
-Responsáveis: Grupo
-
-Para essa ultima Sprint, todo o grupo atuará no desenvolvimento das funcionalidades,
-sendo que o Gustavo atuará, principalmente, na conexão entre o back e front-end (com foco no segundo), enquanto o restante do grupo se focará no desenvolvimento do restante do back-end. 
-
+**5- Planejamento do Design**  
+Responsáveis: William
+Iniciar o planejamento do Design, que será lapidado e aplicado conforme as Sprints
 
