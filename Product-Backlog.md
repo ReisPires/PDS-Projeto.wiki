@@ -8,25 +8,26 @@
 7. Cadastro individual de atividade
 
 8. Atualização de dados pessoais
+9. Atualização de dados da atividade
 
-9. Envio de feedback responsável para professor
-10. Envio de feedback responsável para escola
+10. Envio de feedback responsável para professor
+11. Envio de feedback responsável para escola
 
-11. Edição de informações
-12. Inserção de informações gerais ou específicas
-13. Visualização de informações específicas por filho
+12. Edição de informações
+13. Inserção de informações gerais ou específicas
+14. Visualização de informações específicas por filho
 
-14. Inserção de informações (áudio)
+15. Inserção de informações (áudio)
 
-15. Contato de escola para responsável
-16. Contato de professor para responsável
-17. Feedback de professor para aluno e responsável
+16. Contato de escola para responsável
+17. Contato de professor para responsável
+18. Feedback de professor para aluno e responsável
 
-18. Integração com Facebook para login
-19. Integração com Facebook para compartilhar
-20. Integração com Facebook para like
+19. Integração com Facebook para login
+20. Integração com Facebook para compartilhar
+21. Integração com Facebook para like
 
-21. Design final
+22. Design final
 
-22. Filtro por filho
-23. Busca por informação específica
+23. Filtro por filho
+24. Busca por informação específica
