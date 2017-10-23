@@ -1,3 +1,26 @@
+# **Sprint #4**
+Data de início: 09/10/17   
+Data de término: 15/10/17   
+Link do repositório: https://github.com/ReisPires/PDS-Projeto/tree/c3aa110c24c64add88de1e9d2ffabb990107c464
+
+### **Funcionalidades implementadas:**
+1- Inserção de informações (texto)   
+2- Inserção de informações (Imagem)   
+3- Visualização de informações   
+4- Edição de informações   
+5- Envio de notificações      
+
+### **Problemas Encontrados:** 
+Criação do login (o fato de ela ser diferente no primeiro acesso)
+
+### **Problemas Resolvidos:**
+O banco de dados foi alterado, para suportar o novo esquema de login. Para tal, foi modificada a tabela de usuários e criada uma nova Stored Procedure
+
+### **Considerações Finais sobre a Sprint:**
+Novamente, a questão de disponibilidade e tempo dos integrantes foi um problema. Projetos paralelos dos integrantes  e necessidade de trabalhar juntos, quando todos disponíveis, atrapalhou ritmo
+ 
+## 
+
 # **Sprint #3**
 Data de início: 02/10/17   
 Data de término: 08/10/17   
