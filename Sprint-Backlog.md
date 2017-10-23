@@ -1,5 +1,5 @@
 # **Sprint #4**
-Data de início: 09/09/17   
+Data de início: 09/10/17   
 Data de término: 15/10/17
 
 ## **Funcionalidades implementadas:**
