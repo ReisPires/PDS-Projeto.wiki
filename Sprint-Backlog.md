@@ -7,7 +7,7 @@ Data de término: 15/10/17
 **1- Inserção de informações (texto)**   
 Responsáveis: Grupo 
 
-**2- Inserção de informações (texto)**  
+**2- Inserção de informações (Imagem)**  
 Responsáveis: Grupo
 
 **3- Visualização de informações**  
