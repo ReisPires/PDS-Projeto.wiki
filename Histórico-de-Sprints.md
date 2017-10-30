@@ -1,3 +1,26 @@
+# **Sprint #5**
+Data de início: 23/10/17   
+Data de término: 29/10/17   
+Link do repositório: https://github.com/ReisPires/PDS-Projeto/tree/c3aa110c24c64add88de1e9d2ffabb990107c464
+
+### **Funcionalidades implementadas:**
+1- Atualização do Banco de Dados     
+2- Cadastro individual de aluno     
+3- Cadastro individual de responsável  
+4- Cadastro individual de professor  
+5- Planejamento do Design (primeira parte)  
+
+### **Problemas Encontrados:** 
+Não foram encontrados problemas nessa Sprint.  
+
+### **Problemas Resolvidos:**
+Não houveram problemas a serem resolvidos.
+
+### **Considerações Finais sobre a Sprint:**
+Com a atualização do processo e um pré-planejamento para as sprint do MVP2, o grupo trabalhou melhor e de maneira mais fluida, conseguindo implementar tudo o que foi planejado sem dificuldades ou problemas.
+ 
+## 
+
 # **Sprint #4**
 Data de início: 09/10/17   
 Data de término: 15/10/17   
