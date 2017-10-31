@@ -1,22 +1,24 @@
-# **Sprint #5**
-Data de início: 23/10/17   
-Data de término: 29/10/17
+# **Sprint #6**
+Data de início: 30/10/17   
+Data de término: 06/11/17
 
 ## **Funcionalidades implementadas:**
 
-**1- Atualização do Banco de Dados**   
-Responsáveis: Pedro 
+**1- Cadastro individual de administrador**   
+Responsáveis: grupo 
 
-**2- Cadastro individual de aluno**  
-Responsáveis: Gustavo e Guilherme
+**2- Cadastro individual de atividade**  
+Responsáveis: grupo
 
-**3- Cadastro individual de responsável**  
-Responsáveis: Gustavo e Guilherme
+**3- Edição de informações**  
+Responsáveis: grupo
 
-**4- Cadastro individual de professor**  
-Responsáveis: Gustavo e Guilherme
+**4- Cadastro individual de atividade**  
+Responsáveis: grupo
 
-**5- Planejamento do Design**  
-Responsáveis: William
-Iniciar o planejamento do Design, que será lapidado e aplicado conforme as Sprints
+**5- Cadastro individual de administrador**  
+Responsáveis: grupo
+
+**6- Implementação do Design**  
+Responsáveis: grupo
 
