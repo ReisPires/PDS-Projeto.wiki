@@ -13,12 +13,6 @@ Responsáveis: grupo
 **3- Edição de informações**  
 Responsáveis: grupo
 
-**4- Cadastro individual de atividade**  
-Responsáveis: grupo
-
-**5- Cadastro individual de administrador**  
-Responsáveis: grupo
-
-**6- Implementação do Design**  
+**4- Implementação do Design**  
 Responsáveis: grupo
 
