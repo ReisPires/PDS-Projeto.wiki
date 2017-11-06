@@ -1,4 +1,26 @@
 # **Sprint #5**
+Data de início: 30/10/17   
+Data de término: 06/10/17   
+Link do repositório: https://github.com/ReisPires/PDS-Projeto/tree/c3aa110c24c64add88de1e9d2ffabb990107c464
+
+### **Funcionalidades implementadas:**
+1- Cadastro individual de administrador     
+2- Cadastro individual de atividade     
+3- Edição de informações  
+4- Implementação do Design   
+
+### **Problemas Encontrados:** 
+Não foram encontrados problemas nessa Sprint.  
+
+### **Problemas Resolvidos:**
+Não houveram problemas a serem resolvidos.
+
+### **Considerações Finais sobre a Sprint:**
+Novamente, o grupo trabalhou melhor e conseguiu concluir as tarefas que haviam sido planejadas ainda antes da primeira sprint, quando o grupo fez um planejamento geral das sprints pra todo o MVP2.
+ 
+## 
+
+# **Sprint #5**
 Data de início: 23/10/17   
 Data de término: 29/10/17   
 Link do repositório: https://github.com/ReisPires/PDS-Projeto/tree/c3aa110c24c64add88de1e9d2ffabb990107c464
