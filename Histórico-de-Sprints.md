@@ -1,6 +1,6 @@
 # **Sprint #7**
 Data de início: 06/10/17   
-Data de término: 07/10/17   
+Data de término: 13/10/17   
 Link do repositório: https://github.com/ReisPires/PDS-Projeto/tree/c3aa110c24c64add88de1e9d2ffabb990107c464
 
 ### **Funcionalidades implementadas:**
