@@ -1,3 +1,29 @@
+# **Sprint #7**
+Data de início: 06/10/17   
+Data de término: 07/10/17   
+Link do repositório: https://github.com/ReisPires/PDS-Projeto/tree/c3aa110c24c64add88de1e9d2ffabb990107c464
+
+### **Funcionalidades implementadas:**
+1- Inserção de informações (áudio) (Parcialmente)  
+2- Envio de feedback responsável para professor (Parcialmente)  
+3- Envio de feedback responsável para escola (Parcialmente)  
+4- Contato de escola para responsável (Parcialmente)  
+5- Contato de professor para responsável (Parcialmente) 
+
+### **Problemas Encontrados:** 
+Não foram encontrados problemas nessa Sprint.  
+
+### **Problemas Resolvidos:**
+Não houveram problemas a serem resolvidos.
+
+### **Considerações Finais sobre a Sprint:**
+Dado a ausência de integrantes da equipe (devido a Maratona de Programação, em Foz do Iguaçu), as reuniões tiveram
+de ser remarcadas e as funcionalidades novas não foram finalizadas, sendo revolvido (em reunião) que
+o que foi prometido para a sétima _sprint_ seria "estendido" a oitava semana, que ainda manteria as
+funcionalidades que haviam previamente sido planejadas para ela (inicio da integração com o Facebook).
+
+## 
+
 # **Sprint #6**
 Data de início: 30/10/17   
 Data de término: 06/10/17   
