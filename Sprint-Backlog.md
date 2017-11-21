@@ -1,6 +1,6 @@
-# **Sprint #8**
-Data de início: 14/10/17   
-Data de término: 20/11/17
+# **Sprint #9**
+Data de início: 21/11/17   
+Data de término: 27/11/17
 
 ## **Funcionalidades implementadas:**
 
