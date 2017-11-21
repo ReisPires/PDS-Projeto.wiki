@@ -4,26 +4,26 @@ Data de término: 20/11/17
 
 ## **Funcionalidades implementadas:**
 
-**1- Inserção de informações (áudio) (continuação)**   
+**1- Inserção de informações (áudio) (finalização)**   
 Responsáveis: grupo 
 
-**2- Envio de feedback responsável para professor (continuação)**  
+**2- Envio de feedback responsável para professor (finalização)**  
 Responsáveis: grupo
 
-**3- Envio de feedback responsável para escola (continuação)**  
+**3- Envio de feedback responsável para escola (finalização)**  
 Responsáveis: grupo
 
-**4- Contato de escola para responsável (continuação)**  
+**4- Contato de escola para responsável (finalização)**  
 Responsáveis: grupo
 
-**5- Contato de professor para responsável (continuação)**  
+**5- Contato de professor para responsável (finalização)**  
 Responsáveis: grupo
 
-**6- Integração com Facebook para login (Inicio)**  
+**6- Integração com Facebook para login (continuação)**  
 Responsáveis: grupo
 
-**7- Integração com Facebook para compartilhar (Inicio)**  
+**7- Integração com Facebook para compartilhar (continuação)**  
 Responsáveis: grupo
 
-**8- Integração com Facebook para like (Inicio)**  
+**8- Integração com Facebook para like (continuação)**  
 Responsáveis: grupo
