@@ -1,6 +1,6 @@
 # **Sprint #8**
-Data de início: 14/10/17   
-Data de término: 21/10/17   
+Data de início: 14/11/17   
+Data de término: 21/11/17   
 Link do repositório: https://github.com/ReisPires/PDS-Projeto/tree/c3aa110c24c64add88de1e9d2ffabb990107c464
 
 ### **Funcionalidades implementadas:**
@@ -25,8 +25,8 @@ Por causa do feriado, a sprint durou um dia a mais que o comum. Para a nona spri
 ## 
 
 # **Sprint #7**
-Data de início: 06/10/17   
-Data de término: 13/10/17   
+Data de início: 06/11/17   
+Data de término: 13/11/17   
 Link do repositório: https://github.com/ReisPires/PDS-Projeto/tree/c3aa110c24c64add88de1e9d2ffabb990107c464
 
 ### **Funcionalidades implementadas:**
@@ -52,7 +52,7 @@ funcionalidades que haviam previamente sido planejadas para ela (inicio da integ
 
 # **Sprint #6**
 Data de início: 30/10/17   
-Data de término: 06/10/17   
+Data de término: 06/11/17   
 Link do repositório: https://github.com/ReisPires/PDS-Projeto/tree/c3aa110c24c64add88de1e9d2ffabb990107c464
 
 ### **Funcionalidades implementadas:**
