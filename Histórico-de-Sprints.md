@@ -1,3 +1,29 @@
+# **Sprint #8**
+Data de início: 14/10/17   
+Data de término: 21/10/17   
+Link do repositório: https://github.com/ReisPires/PDS-Projeto/tree/c3aa110c24c64add88de1e9d2ffabb990107c464
+
+### **Funcionalidades implementadas:**
+1- Inserção de informações (áudio) (Parcialmente 2/3)  
+2- Envio de feedback responsável para professor (Parcialmente 2/3)  
+3- Envio de feedback responsável para escola (Parcialmente 2/3)  
+4- Contato de escola para responsável (Parcialmente 2/3)  
+5- Contato de professor para responsável (Parcialmente 2/3) 
+6- Integração com Facebook para login (Inicio)  
+7- Integração com Facebook para compartilhar (Inicio)  
+8- Integração com Facebook para like (Inicio)  
+
+### **Problemas Encontrados:** 
+Não foram encontrados problemas nessa Sprint.  
+
+### **Problemas Resolvidos:**
+Não houveram problemas a serem resolvidos.
+
+### **Considerações Finais sobre a Sprint:**
+Por causa do feriado, a sprint durou um dia a mais que o comum. Para a nona sprint, o grupo vai terminar o que restou das sprints sete e oito e cumprir o que foi programado para a sprint atual. Muito do atraso e lentidão do grupo deve-se a outras tarefas dos integrantes do grupo (cujas datas estão mais próximas). Para essa nona semana, a carga de trabalho paralelo deve ser menor, o que possibilitará ao grupo forcar-se no desenvolvimento deste sistema.
+
+## 
+
 # **Sprint #7**
 Data de início: 06/10/17   
 Data de término: 13/10/17   
