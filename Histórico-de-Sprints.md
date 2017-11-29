@@ -1,3 +1,29 @@
+# **Sprint #9**
+Data de início: 22/11/17   
+Data de término: 28/11/17   
+Link do repositório: https://github.com/ReisPires/PDS-Projeto/tree/c3aa110c24c64add88de1e9d2ffabb990107c464
+
+### **Funcionalidades implementadas:**
+1- Inserção de informações (áudio) (finalização)
+2- Envio de feedback responsável para professor (finalização)
+3- Envio de feedback responsável para escola (finalização)
+4- Contato de escola para responsável (finalização)
+5- Contato de professor para responsável (finalização)
+6- Integração com Facebook para login (continuação)
+7- Integração com Facebook para compartilhar (continuação)
+8- Integração com Facebook para like (continuação)
+
+### **Problemas Encontrados:** 
+Não foram encontrados problemas nessa Sprint.  
+
+### **Problemas Resolvidos:**
+Não houveram problemas a serem resolvidos.
+
+### **Considerações Finais sobre a Sprint:**
+O grupo se reuniu e conversou sobre a nona e décima e ultima sprint, tirando algumas duvidas e estabelecendo algumas coisas que, até então, estavam confusas ou abstratas.
+
+## 
+
 # **Sprint #8**
 Data de início: 14/11/17   
 Data de término: 21/11/17   
