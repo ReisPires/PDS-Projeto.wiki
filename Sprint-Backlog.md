@@ -1,29 +1,20 @@
-# **Sprint #9**
-Data de início: 21/11/17   
-Data de término: 27/11/17
+# **Sprint #10**
+Data de início: 28/11/17   
+Data de término: 03/12/17
 
 ## **Funcionalidades implementadas:**
 
-**1- Inserção de informações (áudio) (finalização)**   
-Responsáveis: grupo 
-
-**2- Envio de feedback responsável para professor (finalização)**  
+**1- Integração com Facebook para login (Finalização)**  
 Responsáveis: grupo
 
-**3- Envio de feedback responsável para escola (finalização)**  
+**2- Integração com Facebook para compartilhar (Finalização)**  
 Responsáveis: grupo
 
-**4- Contato de escola para responsável (finalização)**  
+**3- Integração com Facebook para like (Finalização)**  
 Responsáveis: grupo
 
-**5- Contato de professor para responsável (finalização)**  
+**4- Filtro por filho**  
 Responsáveis: grupo
 
-**6- Integração com Facebook para login (continuação)**  
-Responsáveis: grupo
-
-**7- Integração com Facebook para compartilhar (continuação)**  
-Responsáveis: grupo
-
-**8- Integração com Facebook para like (continuação)**  
+**5- Busca por informação específica**  
 Responsáveis: grupo
