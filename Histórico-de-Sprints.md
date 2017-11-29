@@ -4,14 +4,14 @@ Data de término: 28/11/17
 Link do repositório: https://github.com/ReisPires/PDS-Projeto/tree/c3aa110c24c64add88de1e9d2ffabb990107c464
 
 ### **Funcionalidades implementadas:**
-1- Inserção de informações (áudio) (finalização)
-2- Envio de feedback responsável para professor (finalização)
-3- Envio de feedback responsável para escola (finalização)
-4- Contato de escola para responsável (finalização)
-5- Contato de professor para responsável (finalização)
-6- Integração com Facebook para login (continuação)
-7- Integração com Facebook para compartilhar (continuação)
-8- Integração com Facebook para like (continuação)
+1- Inserção de informações (áudio) (finalização)  
+2- Envio de feedback responsável para professor (finalização)  
+3- Envio de feedback responsável para escola (finalização)  
+4- Contato de escola para responsável (finalização)  
+5- Contato de professor para responsável (finalização)  
+6- Integração com Facebook para login (continuação)  
+7- Integração com Facebook para compartilhar (continuação)  
+8- Integração com Facebook para like (continuação)  
 
 ### **Problemas Encontrados:** 
 Não foram encontrados problemas nessa Sprint.  
