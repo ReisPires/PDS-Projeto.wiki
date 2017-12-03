@@ -34,7 +34,7 @@ Link do repositório: https://github.com/ReisPires/PDS-Projeto/tree/c3aa110c24c6
 2- Envio de feedback responsável para professor (Parcialmente 2/3)  
 3- Envio de feedback responsável para escola (Parcialmente 2/3)  
 4- Contato de escola para responsável (Parcialmente 2/3)  
-5- Contato de professor para responsável (Parcialmente 2/3) 
+5- Contato de professor para responsável (Parcialmente 2/3)  
 6- Integração com Facebook para login (Inicio)  
 7- Integração com Facebook para compartilhar (Inicio)  
 8- Integração com Facebook para like (Inicio)  
